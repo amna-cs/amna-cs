@@ -56,7 +56,7 @@ I aspire to build high-quality software that solves real-world problems, continu
 ## 📫 Connect With Me
 
 - GitHub: **@amna-cs**
-- LinkedIn: *(Coming Soon)*
+- LinkedIn: https://www.linkedin.com/in/amna-atta-ullah-419023454?utm_source=share_via&utm_content=profile&utm_medium=member_android
 
 ---
 
